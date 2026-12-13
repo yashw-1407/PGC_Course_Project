@@ -1,0 +1,18 @@
+{
+  "method": "shape_graph",
+  "choices": {
+    "112x32_s1": "fused",
+    "112x96_s2": "fused",
+    "56x144_s1": "fused",
+    "56x144_s2": "fused",
+    "28x192_s1": "fused",
+    "28x192_s2": "fused",
+    "14x384_s1": "tile16",
+    "14x576_s1": "tile16",
+    "14x576_s2": "torch",
+    "7x960_s1": "torch"
+  },
+  "equivalent_plans": [
+    "shape_graph"
+  ]
+}

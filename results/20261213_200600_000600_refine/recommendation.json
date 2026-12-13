@@ -1,0 +1,18 @@
+{
+  "mode": "custom_graph",
+  "plan": "fused",
+  "choices": {
+    "112x32_s1": "fused",
+    "112x96_s2": "fused",
+    "56x144_s1": "fused",
+    "56x144_s2": "fused",
+    "28x192_s1": "fused",
+    "28x192_s2": "fused",
+    "14x384_s1": "fused",
+    "14x576_s1": "fused",
+    "14x576_s2": "fused",
+    "7x960_s1": "fused"
+  },
+  "rule": "Require 2% lower median and 5/7 wins to change incumbent",
+  "uses_graph": true
+}

@@ -1,0 +1,41 @@
+{
+  "choices": {
+    "112x32_s1": "torch",
+    "112x96_s2": "tile32",
+    "56x144_s1": "torch",
+    "56x144_s2": "torch",
+    "28x192_s1": "torch",
+    "28x192_s2": "fused",
+    "14x384_s1": "tile32",
+    "14x576_s1": "tile32",
+    "14x576_s2": "torch",
+    "7x960_s1": "torch"
+  },
+  "fixed": "tile32",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "driver": "610.91",
+    "capability": [
+      8,
+      9
+    ],
+    "python": "3.13.5",
+    "torch": "2.10.0+cu128",
+    "vision": "0.25.0+cu128",
+    "cuda": "12.8",
+    "model": "MobileNetV2 IMAGENET1K_V2",
+    "input": "1 x 3 x 224 x 224 FP32 NCHW",
+    "sha256": "23ccf7cb6ebbbc9f036be415154fc7d49923b0ca8417205d592aa974e893f24d"
+  },
+  "setup_s": 1.2012612000035006,
+  "valid": [
+    "original",
+    "folded",
+    "separate",
+    "fused",
+    "tile16",
+    "tile32",
+    "fixed",
+    "selected"
+  ]
+}

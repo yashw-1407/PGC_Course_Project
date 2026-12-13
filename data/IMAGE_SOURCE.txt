@@ -1,0 +1,8 @@
+100 Imagenette validation images for a course experiment. 10 per class.
+Source: fast.ai Imagenette (subset of ImageNet), https://github.com/fastai/imagenette
+Archive: https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz
+MD5: e793b78cc4c9e9a4ccc0c1155377a412
+Original JPEG bytes retained. Selection: sort validation paths within each synset, sample 10 per group with Python random.Random(42) in ascending synset order.
+See image_manifest.csv for file names, class identifiers and SHA-256 checksums.
+Use for educational evaluation. Original rights remain with the image owners.
+Keep photos out of public code repositories. The project checks prediction agreement, not labelled classification accuracy.

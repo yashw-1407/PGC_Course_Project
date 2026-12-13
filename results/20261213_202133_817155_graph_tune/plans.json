@@ -1,0 +1,59 @@
+{
+  "plans": {
+    "folded_graph": {
+      "112x32_s1": "torch",
+      "112x96_s2": "torch",
+      "56x144_s1": "torch",
+      "56x144_s2": "torch",
+      "28x192_s1": "torch",
+      "28x192_s2": "torch",
+      "14x384_s1": "torch",
+      "14x576_s1": "torch",
+      "14x576_s2": "torch",
+      "7x960_s1": "torch"
+    },
+    "fused_graph": {
+      "112x32_s1": "fused",
+      "112x96_s2": "fused",
+      "56x144_s1": "fused",
+      "56x144_s2": "fused",
+      "28x192_s1": "fused",
+      "28x192_s2": "fused",
+      "14x384_s1": "fused",
+      "14x576_s1": "fused",
+      "14x576_s2": "fused",
+      "7x960_s1": "fused"
+    },
+    "old_graph": {
+      "112x32_s1": "torch",
+      "112x96_s2": "tile32",
+      "56x144_s1": "torch",
+      "56x144_s2": "torch",
+      "28x192_s1": "torch",
+      "28x192_s2": "fused",
+      "14x384_s1": "tile32",
+      "14x576_s1": "tile32",
+      "14x576_s2": "torch",
+      "7x960_s1": "torch"
+    },
+    "shape_graph": {
+      "112x32_s1": "fused",
+      "112x96_s2": "fused",
+      "56x144_s1": "fused",
+      "56x144_s2": "fused",
+      "28x192_s1": "fused",
+      "28x192_s2": "fused",
+      "14x384_s1": "tile16",
+      "14x576_s1": "tile16",
+      "14x576_s2": "torch",
+      "7x960_s1": "torch"
+    }
+  },
+  "aliases": {
+    "folded_graph": "folded_graph",
+    "fused_graph": "fused_graph",
+    "old_graph": "old_graph",
+    "shape_graph": "shape_graph"
+  },
+  "tune_s": 2.426665099999809
+}
